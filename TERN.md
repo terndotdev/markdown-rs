@@ -1,6 +1,6 @@
 # markdown-rs 1.0.0, patched for tern
 
-Branch `tern/1.0.0` is [markdown-rs](https://github.com/wooorm/markdown-rs) at tag `1.0.0` with one change on top. [tern](https://github.com/opficdev/tern) and GPUI Kit's text view parse Markdown with it: tern's `[patch.crates-io]` puts this branch in place of the registry crate.
+Branch `tern/1.0.0` is [markdown-rs](https://github.com/wooorm/markdown-rs) at tag `1.0.0` with one change on top. [tern](https://github.com/terndotdev/tern) and GPUI Kit's text view parse Markdown with it: tern's `[patch.crates-io]` puts this branch in place of the registry crate.
 
 ## What tern changes
 
